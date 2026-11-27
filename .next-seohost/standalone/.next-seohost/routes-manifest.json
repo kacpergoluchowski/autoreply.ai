@@ -1,0 +1,161 @@
+{
+  "version": 3,
+  "pages404": true,
+  "appType": "app",
+  "caseSensitive": false,
+  "basePath": "",
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "internal": true,
+      "priority": true,
+      "statusCode": 308,
+      "regex": "^(?:/((?:[^/]+?)(?:/(?:[^/]+?))*))/$"
+    }
+  ],
+  "headers": [],
+  "onMatchHeaders": [],
+  "rewrites": {
+    "beforeFiles": [],
+    "afterFiles": [],
+    "fallback": []
+  },
+  "dynamicRoutes": [
+    {
+      "page": "/businesses/[businessId]",
+      "regex": "^/businesses/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPbusinessId": "nxtPbusinessId"
+      },
+      "namedRegex": "^/businesses/(?<nxtPbusinessId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/businesses/[businessId]/facebook",
+      "regex": "^/businesses/([^/]+?)/facebook(?:/)?$",
+      "routeKeys": {
+        "nxtPbusinessId": "nxtPbusinessId"
+      },
+      "namedRegex": "^/businesses/(?<nxtPbusinessId>[^/]+?)/facebook(?:/)?$"
+    },
+    {
+      "page": "/businesses/[businessId]/google",
+      "regex": "^/businesses/([^/]+?)/google(?:/)?$",
+      "routeKeys": {
+        "nxtPbusinessId": "nxtPbusinessId"
+      },
+      "namedRegex": "^/businesses/(?<nxtPbusinessId>[^/]+?)/google(?:/)?$"
+    },
+    {
+      "page": "/businesses/[businessId]/profiles/facebook",
+      "regex": "^/businesses/([^/]+?)/profiles/facebook(?:/)?$",
+      "routeKeys": {
+        "nxtPbusinessId": "nxtPbusinessId"
+      },
+      "namedRegex": "^/businesses/(?<nxtPbusinessId>[^/]+?)/profiles/facebook(?:/)?$"
+    },
+    {
+      "page": "/businesses/[businessId]/profiles/facebook/posts/[postId]",
+      "regex": "^/businesses/([^/]+?)/profiles/facebook/posts/([^/]+?)(?:/)?$",
+      "routeKeys": {
+        "nxtPbusinessId": "nxtPbusinessId",
+        "nxtPpostId": "nxtPpostId"
+      },
+      "namedRegex": "^/businesses/(?<nxtPbusinessId>[^/]+?)/profiles/facebook/posts/(?<nxtPpostId>[^/]+?)(?:/)?$"
+    },
+    {
+      "page": "/businesses/[businessId]/profiles/google",
+      "regex": "^/businesses/([^/]+?)/profiles/google(?:/)?$",
+      "routeKeys": {
+        "nxtPbusinessId": "nxtPbusinessId"
+      },
+      "namedRegex": "^/businesses/(?<nxtPbusinessId>[^/]+?)/profiles/google(?:/)?$"
+    }
+  ],
+  "staticRoutes": [
+    {
+      "page": "/",
+      "regex": "^/(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/(?:/)?$"
+    },
+    {
+      "page": "/_global-error",
+      "regex": "^/_global\\-error(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_global\\-error(?:/)?$"
+    },
+    {
+      "page": "/_not-found",
+      "regex": "^/_not\\-found(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/_not\\-found(?:/)?$"
+    },
+    {
+      "page": "/api/facebook/callback",
+      "regex": "^/api/facebook/callback(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/facebook/callback(?:/)?$"
+    },
+    {
+      "page": "/api/google/callback",
+      "regex": "^/api/google/callback(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/api/google/callback(?:/)?$"
+    },
+    {
+      "page": "/businesses",
+      "regex": "^/businesses(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/businesses(?:/)?$"
+    },
+    {
+      "page": "/dashboard",
+      "regex": "^/dashboard(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/dashboard(?:/)?$"
+    },
+    {
+      "page": "/inbox",
+      "regex": "^/inbox(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/inbox(?:/)?$"
+    },
+    {
+      "page": "/login",
+      "regex": "^/login(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/login(?:/)?$"
+    },
+    {
+      "page": "/register",
+      "regex": "^/register(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/register(?:/)?$"
+    },
+    {
+      "page": "/settings",
+      "regex": "^/settings(?:/)?$",
+      "routeKeys": {},
+      "namedRegex": "^/settings(?:/)?$"
+    }
+  ],
+  "dataRoutes": [],
+  "rsc": {
+    "header": "rsc",
+    "varyHeader": "rsc, next-router-state-tree, next-router-prefetch, next-router-segment-prefetch",
+    "prefetchHeader": "next-router-prefetch",
+    "didPostponeHeader": "x-nextjs-postponed",
+    "contentTypeHeader": "text/x-component",
+    "suffix": ".rsc",
+    "prefetchSegmentHeader": "next-router-segment-prefetch",
+    "prefetchSegmentSuffix": ".segment.rsc",
+    "prefetchSegmentDirSuffix": ".segments",
+    "clientParamParsing": false,
+    "dynamicRSCPrerender": false
+  },
+  "rewriteHeaders": {
+    "pathHeader": "x-nextjs-rewritten-path",
+    "queryHeader": "x-nextjs-rewritten-query"
+  }
+}

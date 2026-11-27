@@ -1,0 +1,49 @@
+.button {
+  display: grid;
+  min-height: 48px;
+  place-items: center;
+  padding: 8px 12px;
+  border: 1px solid transparent;
+  border-radius: 14px;
+  font-size: 1rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+.button:focus-visible {
+  outline: 2px solid #35118a;
+  outline-offset: 4px;
+}
+
+.primary {
+  background: radial-gradient(ellipse at top left, #a058fc, transparent 65%),
+    linear-gradient(155deg, #7b3dfa, #612cf6 72%);
+  color: #fff;
+}
+
+.secondary {
+  border-color: #dddfee;
+  background: #faf9fe;
+  box-shadow: 0 2px 4px #35276b0d;
+  color: #09090b;
+}
+
+@media (hover: hover) {
+  .button {
+    transition: background-color 180ms ease, box-shadow 180ms ease;
+  }
+
+  .primary:not(:disabled):hover {
+    box-shadow: inset 0 0 0 100px #f176ef24;
+  }
+
+  .secondary:not(:disabled):hover {
+    background-color: #f3edff;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .button {
+    transition: none;
+  }
+}

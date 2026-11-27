@@ -1,0 +1,19 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/api/facebook/callback/route": "app/api/facebook/callback/route.js",
+  "/api/google/callback/route": "app/api/google/callback/route.js",
+  "/page": "app/page.js",
+  "/(panel)/businesses/[businessId]/profiles/google/page": "app/(panel)/businesses/[businessId]/profiles/google/page.js",
+  "/(panel)/(overview)/businesses/page": "app/(panel)/(overview)/businesses/page.js",
+  "/(panel)/(overview)/dashboard/page": "app/(panel)/(overview)/dashboard/page.js",
+  "/(panel)/(overview)/inbox/page": "app/(panel)/(overview)/inbox/page.js",
+  "/(panel)/(overview)/settings/page": "app/(panel)/(overview)/settings/page.js",
+  "/(panel)/businesses/[businessId]/(details)/facebook/page": "app/(panel)/businesses/[businessId]/(details)/facebook/page.js",
+  "/(panel)/businesses/[businessId]/(details)/google/page": "app/(panel)/businesses/[businessId]/(details)/google/page.js",
+  "/(panel)/businesses/[businessId]/(details)/page": "app/(panel)/businesses/[businessId]/(details)/page.js",
+  "/(panel)/businesses/[businessId]/profiles/facebook/(profile)/page": "app/(panel)/businesses/[businessId]/profiles/facebook/(profile)/page.js",
+  "/(panel)/businesses/[businessId]/profiles/facebook/posts/[postId]/page": "app/(panel)/businesses/[businessId]/profiles/facebook/posts/[postId]/page.js",
+  "/(auth)/register/page": "app/(auth)/register/page.js",
+  "/(auth)/login/page": "app/(auth)/login/page.js"
+}

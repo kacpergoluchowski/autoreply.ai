@@ -1,0 +1,7 @@
+node_modules/
+.next/
+.next-deploy/
+/autoreply-seohost.tar.gz
+next-env.d.ts
+*.tsbuildinfo
+.env.local

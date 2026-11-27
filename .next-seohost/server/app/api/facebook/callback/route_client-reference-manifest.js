@@ -1,0 +1,1 @@
+globalThis.__RSC_MANIFEST=(globalThis.__RSC_MANIFEST||{});globalThis.__RSC_MANIFEST["/api/facebook/callback/route"]={"moduleLoading":{"prefix":"/_next/"},"ssrModuleMapping":{},"edgeSSRModuleMapping":{},"clientModules":{},"entryCSSFiles":{"D:\\Programowanie\\Repos\\autoreply.ai\\app\\api\\facebook\\callback\\route":[]},"rscModuleMapping":{},"edgeRscModuleMapping":{}};

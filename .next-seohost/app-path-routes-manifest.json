@@ -1,0 +1,19 @@
+{
+  "/_not-found/page": "/_not-found",
+  "/_global-error/page": "/_global-error",
+  "/api/facebook/callback/route": "/api/facebook/callback",
+  "/api/google/callback/route": "/api/google/callback",
+  "/page": "/",
+  "/(panel)/businesses/[businessId]/profiles/google/page": "/businesses/[businessId]/profiles/google",
+  "/(panel)/(overview)/businesses/page": "/businesses",
+  "/(panel)/(overview)/dashboard/page": "/dashboard",
+  "/(panel)/(overview)/inbox/page": "/inbox",
+  "/(panel)/(overview)/settings/page": "/settings",
+  "/(panel)/businesses/[businessId]/(details)/facebook/page": "/businesses/[businessId]/facebook",
+  "/(panel)/businesses/[businessId]/(details)/google/page": "/businesses/[businessId]/google",
+  "/(panel)/businesses/[businessId]/(details)/page": "/businesses/[businessId]",
+  "/(panel)/businesses/[businessId]/profiles/facebook/(profile)/page": "/businesses/[businessId]/profiles/facebook",
+  "/(panel)/businesses/[businessId]/profiles/facebook/posts/[postId]/page": "/businesses/[businessId]/profiles/facebook/posts/[postId]",
+  "/(auth)/register/page": "/register",
+  "/(auth)/login/page": "/login"
+}

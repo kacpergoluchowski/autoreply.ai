@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+button {
+  cursor: pointer;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+.start-page {
+  padding-block: 24px calc(24px + min(7.4svh, 76px));
+}
+
+.welcome-background {
+  background:
+    radial-gradient(ellipse at 0 0, #faf8fd, transparent 56%),
+    radial-gradient(ellipse at 0 100%, #e8defb, transparent 63%),
+    radial-gradient(ellipse at 100% 0, #e9e3fc, transparent 57%),
+    radial-gradient(ellipse at 100% 100%, #e6e1fa, transparent 55%),
+    #f5f2fd;
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
